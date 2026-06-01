@@ -2,8 +2,8 @@
 
 > Classification multi-classes · scikit-learn · Python 3 · 167 669 observations
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nouuuuuuuur/Projet-ML-chicago-food/blob/main/chicago_food_ml_Elkasra_Nourelhouda.ipynb)
-[![nbviewer](https://img.shields.io/badge/Notebook-nbviewer-orange?logo=jupyter)](https://nbviewer.org/github/Nouuuuuuuur/Projet-ML-chicago-food/blob/main/chicago_food_ml_Elkasra_Nourelhouda.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nouuuuuuuur/Projet-ML-chicago-food-Elkasra-Nourelhouda/blob/main/chicago_food_ml_Elkasra_Nourelhouda.ipynb)
+[![nbviewer](https://img.shields.io/badge/Notebook-nbviewer-orange?logo=jupyter)](https://nbviewer.org/github/Nouuuuuuuur/Projet-ML-chicago-food-Elkasra-Nourelhouda/blob/main/chicago_food_ml_Elkasra_Nourelhouda.ipynb)
 [![Dataset](https://img.shields.io/badge/Dataset-Chicago%20Data%20Portal-blue?logo=databricks)](https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5)
 [![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
